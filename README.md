@@ -1,21 +1,21 @@
-# FileMaster
+# NEON RUSH
 
-A privacy-first, browser-based toolkit for everyday file and document tasks. The first milestone focuses on a polished responsive web app, local-first processing, accessible UI, and a reliable Android/PWA foundation.
+A mobile-first 3D neon street-racing game built with Godot 4.
 
-## Development
+## Current prototype
+- Procedural 3D oval race track with emissive neon barriers.
+- Low-poly sports car, chase camera, throttle, steering, brake and nitro.
+- Touch controls for Android and keyboard controls for desktop testing.
+- Offline practice mode.
+- WebSocket room connection and live opponent position snapshots (multiplayer prototype).
 
-- Node.js 20.19+ or 22.12+
-- `npm install`
-- `npm run dev`
-- `npm run build`
+## Build
+Open the `game/` folder in Godot 4.4.1. The Android export preset is named **Android**.
 
-## Principles
+GitHub Actions builds a debug APK and publishes it as the `neon-rush-android-debug` artifact.
 
-- Process files locally whenever practical; never upload user files by default.
-- No deceptive ad placement, forced clicks, or ads that obstruct core tasks.
-- AdMob must use Google's test ad units during development and only be enabled after consent and policy review.
-- Never promise absolute privacy or security; explain browser/device limitations.
+## Online server
+The Node.js WebSocket service is in `server/`. A Render Blueprint is provided in `render.yaml`. Deploy it and confirm the service URL before online multiplayer can connect. Update `SERVER_URL` in `game/scripts/main.gd` if the deployed hostname differs.
 
-## Roadmap
-
-See [ROADMAP.md](ROADMAP.md).
+## Important
+This is an early playable prototype, not a finished commercial game. Multiplayer currently relays player position snapshots; authoritative physics, anti-cheat, race rules, persistence, final 3D assets, audio, device profiling and production signing are still planned.
