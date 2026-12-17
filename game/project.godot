@@ -1,11 +1,11 @@
-; NEON RUSH - 3D online street racing
+; NEON RUSH - modular 3D arcade racer
 config_version=5
 
 [application]
 config/name="NEON RUSH"
 run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.4", "GL Compatibility")
-config/description="Neon Rush is a mobile-first 3D street racing game."
+config/description="A mobile-first 3D arcade racing game."
 
 [display]
 window/size/viewport_width=1280
@@ -38,8 +38,7 @@ nitro={
 }
 
 [rendering]
-textures/vram_compression/import_etc2_astc=true
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
 textures/default_filters/use_nearest_mipmap_filter=false
-environment/defaults/default_clear_color=Color(0.012, 0.018, 0.035, 1)
+environment/defaults/default_clear_color=Color(0.008, 0.012, 0.028, 1)
