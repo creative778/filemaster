@@ -55,7 +55,10 @@ function App() {
     try {
       const merged = await PDFDocument.create();
       for (const file of pdfs) { const doc = await PDFDocument.load(await file.arrayBuffer()); const pages = await merged.copyPages(doc, doc.getPageIndices()); pages.forEach(p => merged.addPage(p)); }
-      saveBlob(new Blob([await merged.save()], { type: 'application/pdf' }), 'filemaster-merged.pdf');
+      const mergedBytes = await merged.save();
+      const pdfBuffer = new ArrayBuffer(mergedBytes.byteLength);
+      new Uint8Array(pdfBuffer).set(mergedBytes);
+      saveBlob(new Blob([pdfBuffer], { type: 'application/pdf' }), 'filemaster-merged.pdf');
       setNotice('PDFs merged successfully.');
     } catch { setNotice('Unable to merge these PDFs. Check that they are valid and not password protected.'); }
     finally { setBusy(false); }
