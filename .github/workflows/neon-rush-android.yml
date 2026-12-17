@@ -2,7 +2,7 @@ name: NEON RUSH Android Build
 
 on:
   push:
-    branches: [neon-rush-rebuild]
+    branches: [neon-rush-rebuild, neon-rush-professional-rebuild]
     paths:
       - "game/**"
       - ".github/workflows/neon-rush-android.yml"
