@@ -20,4 +20,14 @@ jobs:
       - name: Install dependencies
         run: npm install
       - name: Typecheck and production build
-        run: npm run build
+        shell: bash
+        run: |
+          set +e
+          npm run build > build-output.txt 2>&1
+          result=$?
+          cat build-output.txt
+          if [ "$result" -ne 0 ]; then
+            { echo '## Build diagnostics'; echo '```text'; cat build-output.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+            while IFS= read -r line; do echo "::error::$line"; done < build-output.txt
+            exit "$result"
+          fi
