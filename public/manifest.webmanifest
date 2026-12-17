@@ -1,0 +1,10 @@
+{
+  "name": "FileMaster",
+  "short_name": "FileMaster",
+  "description": "Your everyday file toolkit, private by design.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d18",
+  "theme_color": "#090d18",
+  "icons": []
+}
