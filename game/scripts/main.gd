@@ -272,6 +272,13 @@ func _build_ui() -> void:
 	status_label.add_theme_font_size_override("font_size", 17)
 	status_label.add_theme_color_override("font_color", Color(0.2, 0.9, 1.0))
 	controls_layer.add_child(status_label)
+	var pause_button := Button.new()
+	pause_button.text = "PAUSE"
+	pause_button.set_anchors_preset(Control.PRESET_TOP_RIGHT)
+	pause_button.position = Vector2(-116, 22)
+	pause_button.size = Vector2(92, 44)
+	pause_button.pressed.connect(_show_menu)
+	controls_layer.add_child(pause_button)
 	_make_touch_button(controls_layer, "◀", Vector2(28, -128), Vector2(88, 88), "left")
 	_make_touch_button(controls_layer, "▶", Vector2(126, -128), Vector2(88, 88), "right")
 	_make_touch_button(controls_layer, "BRAKE", Vector2(-218, -118), Vector2(92, 82), "brake")
