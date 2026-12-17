@@ -4,8 +4,8 @@ const VehicleScript = preload("res://scripts/pro/vehicle_controller.gd")
 const TrackScript = preload("res://scripts/pro/track_builder.gd")
 const CameraScript = preload("res://scripts/pro/chase_camera.gd")
 
-var player: CharacterBody3D
-var chase_camera: Camera3D
+var player
+var chase_camera
 var hud: Label
 var menu: Control
 var driving_ui: Control
