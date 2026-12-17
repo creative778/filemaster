@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState } from 'react';
-import { Archive, ArrowDownToLine, ArrowRight, Check, ChevronDown, CircleHelp, FileImage, FileText, Files, Fingerprint, Gauge, ImagePlus, Layers3, LockKeyhole, Menu, Moon, QrCode, ScanLine, Search, ShieldCheck, Sparkles, Sun, Type, Upload, WandSparkles, X, Zap } from 'lucide-react';
+import { Archive, ArrowDownToLine, ArrowRight, Check, CircleHelp, FileImage, FileText, Files, Fingerprint, Gauge, ImagePlus, Layers3, LockKeyhole, Moon, QrCode, Search, ShieldCheck, Sparkles, Sun, Type, Upload, WandSparkles, X, Zap } from 'lucide-react';
 import { PDFDocument } from 'pdf-lib';
 import JSZip from 'jszip';
 import QRCode from 'qrcode';
