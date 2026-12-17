@@ -55,6 +55,14 @@ jobs:
           export/android/java_sdk_path = "$JAVA_HOME"
           EOF
 
+      - name: Validate multiplayer server
+        run: node --check server/index.js
+
+      - name: Prepare Android debug signing key
+        run: |
+          mkdir -p ~/.android
+          keytool -genkeypair -v -keystore ~/.android/debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+
       - name: Validate project
         run: godot --headless --path game --editor --quit
 
