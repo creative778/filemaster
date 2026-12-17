@@ -77,11 +77,11 @@ jobs:
 
       - name: Export Android APK
         run: |
-          mkdir -p game/build
+          mkdir -p "$GITHUB_WORKSPACE/game/build"
           GODOT_ANDROID_KEYSTORE_DEBUG_PATH="$HOME/.android/debug.keystore" \
           GODOT_ANDROID_KEYSTORE_DEBUG_USER="androiddebugkey" \
           GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD="android" \
-          godot --headless --verbose --path game --export-debug "Android" build/NeonRush-debug.apk
+          godot --headless --verbose --path "$GITHUB_WORKSPACE/game" --export-debug "Android" "$GITHUB_WORKSPACE/game/build/NeonRush-debug.apk"
 
       - name: Verify APK
         run: |
