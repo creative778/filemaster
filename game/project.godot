@@ -15,6 +15,28 @@ window/size/window_height_override=720
 window/stretch/mode="canvas_items"
 window/handheld/orientation=1
 
+[input]
+accelerate={
+"deadzone": 0.5,
+"events": [Object(InputEventKey, "physical_keycode": 87)]
+}
+brake={
+"deadzone": 0.5,
+"events": [Object(InputEventKey, "physical_keycode": 83)]
+}
+steer_left={
+"deadzone": 0.5,
+"events": [Object(InputEventKey, "physical_keycode": 65)]
+}
+steer_right={
+"deadzone": 0.5,
+"events": [Object(InputEventKey, "physical_keycode": 68)]
+}
+nitro={
+"deadzone": 0.5,
+"events": [Object(InputEventKey, "physical_keycode": 32)]
+}
+
 [rendering]
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
